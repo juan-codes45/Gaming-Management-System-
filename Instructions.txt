@@ -1,0 +1,4 @@
+Install NODEJS from https://nodejs.org/en/
+
+from the command prompt, to to the inside of the frontend folder write NPM INSTALL and press enter then write START and press enter
+in another command prompt window, enter the backend folder and write NPM INSTALL and press enter then write START and press entersta

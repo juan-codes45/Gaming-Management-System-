@@ -1,0 +1,15 @@
+.App {
+  @apply w-screen h-screen flex text-center
+}
+
+.darken:before {
+  @apply w-full h-full left-0 top-0 z-[0] absolute bg-[#000000] bg-opacity-50  ;
+  content: "";
+}
+
+h1 {
+  @apply text-[6vmin] font-bold;
+}
+h2 {
+  @apply text-[4vmin] font-bold
+}
